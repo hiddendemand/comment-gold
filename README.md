@@ -2,6 +2,10 @@
 
 # Comment Gold
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/hiddendemand/comment-gold/blob/main/comment_gold.ipynb)
+
+No terminal or local Python install needed. Paste a YouTube channel URL and press Play.
+
 **Find what your audience is already asking to buy, straight from public YouTube comments.**
 
 > Want the full launch plan for your niche? Browse the [Creator Monetization and Launch Teardown Directory](<!-- DIRECTORY_URL -->https://hidden-demand.apps.grok.bot<!-- /DIRECTORY_URL -->), get the weekly [Hidden Demand Brief newsletter](<!-- NEWSLETTER_URL -->https://hidden-demand.apps.grok.bot<!-- /NEWSLETTER_URL -->), or [book a free 15-minute launch breakdown](https://calendar.google.com/calendar/appointments/schedules/AcZssZ3mmcp7YI59vn_I1IBI0-l8vGUAgz9ebQXNVAjOY_mG45VMoBcjxVHnzrbHvWfW5m9gTG7wijfQ).
@@ -90,6 +94,7 @@ Disclaimer: Illustrative example math before platform fees and expenses, not a p
 | File | What it is |
 | --- | --- |
 | `comment_gold.py` | The tool itself |
+| `comment_gold.ipynb` | The same tool as a 1-click Google Colab notebook |
 | `SKILL.md` | Instructions for AI assistants |
 | `links.json` | The three links used in the report footer |
 | `requirements.txt` | The one dependency (yt-dlp) |
