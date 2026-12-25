@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Comment Gold">
+  <rect width="1200" height="400" fill="#141414"/>
+  <circle cx="1010" cy="200" r="120" fill="#E0B341" opacity="0.9"/>
+  <circle cx="1010" cy="200" r="80" fill="#141414"/>
+  <text x="1010" y="222" font-family="Arial, sans-serif" font-size="70" fill="#E0B341" text-anchor="middle">$</text>
+  <text x="80" y="170" font-family="Arial, sans-serif" font-size="84" font-weight="bold" fill="#FFFFFF">Comment Gold</text>
+  <text x="80" y="240" font-family="Arial, sans-serif" font-size="34" fill="#E0B341">Find what your audience is already asking to buy</text>
+  <text x="80" y="300" font-family="Arial, sans-serif" font-size="26" fill="#BBBBBB">Public YouTube comments in. Offer ideas, hooks and launch math out.</text>
+</svg>
